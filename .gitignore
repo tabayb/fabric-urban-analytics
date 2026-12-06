@@ -253,3 +253,7 @@ pipelines/**/manifest.json
 
 # Pipeline with potential API credentials
 pipelines/pl_ingest_openaq_no2/
+
+# Great Expectations integration data
+/integrations/great_expectations/taxi_quality_sample.parquet
+*:Zone.Identifier

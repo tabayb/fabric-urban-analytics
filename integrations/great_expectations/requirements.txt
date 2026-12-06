@@ -1,0 +1,5 @@
+great_expectations==1.25.0
+pandas==3.1.2
+pyarrow==26.0.1
+python-dotenv==1.2.4
+python-telegram-bot==22.8
