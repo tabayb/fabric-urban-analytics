@@ -1,0 +1,25 @@
+{
+    "report_date": "2026-12-08",
+    "period_start": "2025-06-01",
+    "period_end": "2025-06-30",
+    "source": "Microsoft Fabric - Test Data",
+    "total_records": 2,
+    "data": [
+        {
+            "trip_date": "2025-06-01",
+            "PULocationID": 132,
+            "daily_trips": 1250,
+            "total_amount_usd": 28750.50,
+            "avg_fare_usd": 23.45,
+            "avg_duration_minutes": 18.5
+        },
+        {
+            "trip_date": "2025-06-01",
+            "PULocationID": 138,
+            "daily_trips": 980,
+            "total_amount_usd": 21560.75,
+            "avg_fare_usd": 22.15,
+            "avg_duration_minutes": 16.8
+        }
+    ]
+}
